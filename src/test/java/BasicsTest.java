@@ -28,5 +28,7 @@ public class BasicsTest {
         page.getByPlaceholder("you@email.com").fill("harieditz143@gmail.com");
         page.getByLabel("Password").fill("HariEditz@123");
         page.getByRole(AriaRole.BUTTON,new Page.GetByRoleOptions().setName("Sign In")).click();
+        assertThat(page.getByRole(AriaRole.LINK,
+                new Page.GetByRoleOptions().setName("Browse Events →"))).isVisible();
     }
 }
