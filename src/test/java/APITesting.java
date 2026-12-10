@@ -7,6 +7,9 @@ import org.testng.Assert;
 import org.testng.annotations.Test;
 
 import java.util.HashMap;
+import java.util.List;
+
+import static org.testng.Assert.assertTrue;
 
 public class APITesting {
 
@@ -24,7 +27,7 @@ public class APITesting {
                 RequestOptions.create().setData(loginPayLoad));
 
         //for status assertion
-        Assert.assertTrue(loginResponse.ok());
+        assertTrue(loginResponse.ok());
 
         //To get the text from the json which give as a resonse when you post
         //Json path is loading the entire text and we extract only the token here
@@ -47,6 +50,16 @@ public class APITesting {
         Assert.assertTrue(evenResponse.ok(), "Create event should be succeed");
 
         //Extracting the id from the response
-        String eventId = JsonPath.read(evenResponse.text(), "$.data.id").toString();
+        int eventId = JsonPath.read(evenResponse.text(), "$.data.id");
+
+        //Get Event:
+        APIResponse retrieveEvents = apiRequest.get("https://api.eventhub.rahulshettyacademy.com/api/events",
+                RequestOptions.create().setQueryParam("page","1").setQueryParam("limit","10")
+                        .setHeader("Authorization","Bearer "+token));
+        Assert.assertTrue(retrieveEvents.ok(), "Events should be retrieved");
+
+        //Now we have too much of data in the json
+        List<Integer> allEventId = JsonPath.read(retrieveEvents.text(),"$.data[*].id");
+        Assert.assertTrue(allEventId.contains(eventId));
     }
 }
