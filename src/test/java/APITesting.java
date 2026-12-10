@@ -63,5 +63,15 @@ public class APITesting {
                 RequestOptions.create().setHeader("Authorization","Bearer "+token));
 
         Assert.assertTrue(deleteResponse.ok());
+
+        //Verify Deletion is Successful
+        APIResponse verifyResponse = apiRequest.get("https://api.eventhub.rahulshettyacademy.com/api/events",
+                RequestOptions.create().setQueryParam("page","1").setQueryParam("limit","10")
+                        .setHeader("Authorization","Bearer "+token));
+        Assert.assertTrue(verifyResponse.ok());
+
+        List<Integer> allEventIdAfterDeletion = JsonPath.read(verifyResponse.text(),"$.data[*].id");
+        Assert.assertFalse(allEventIdAfterDeletion.contains(eventId));
+
     }
 }
