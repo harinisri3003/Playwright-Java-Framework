@@ -26,10 +26,8 @@ public class APITesting {
         APIResponse loginResponse = apiRequest.post("https://api.eventhub.rahulshettyacademy.com/api/auth/login",
                 RequestOptions.create().setData(loginPayLoad));
 
-        //for status assertion
         assertTrue(loginResponse.ok());
 
-        //To get the text from the json which give as a resonse when you post
         //Json path is loading the entire text and we extract only the token here
         String token = JsonPath.read(loginResponse.text(),"$.token");
 
@@ -48,8 +46,6 @@ public class APITesting {
                 RequestOptions.create().setHeader("Authorization","Bearer "+token).setData(createEventPayload));
 
         Assert.assertTrue(evenResponse.ok(), "Create event should be succeed");
-
-        //Extracting the id from the response
         int eventId = JsonPath.read(evenResponse.text(), "$.data.id");
 
         //Get Event:
@@ -61,5 +57,11 @@ public class APITesting {
         //Now we have too much of data in the json
         List<Integer> allEventId = JsonPath.read(retrieveEvents.text(),"$.data[*].id");
         Assert.assertTrue(allEventId.contains(eventId));
+
+        //Delete Event
+        APIResponse deleteResponse = apiRequest.delete("https://api.eventhub.rahulshettyacademy.com/api/events/"+eventId,
+                RequestOptions.create().setHeader("Authorization","Bearer "+token));
+
+        Assert.assertTrue(deleteResponse.ok());
     }
 }
