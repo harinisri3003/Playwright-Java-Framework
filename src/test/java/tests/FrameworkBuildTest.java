@@ -32,20 +32,9 @@ public class FrameworkBuildTest extends TestBase {
         eventPage.findEventCard(eventTitle);
         int seatsNumBeforeBooking = eventPage.getSeatsCount(eventTitle);
         BookingFormPage bookingFormPage = eventPage.proceedToBookingEvent(eventTitle);
-
-        //Booking Page
-        page.getByPlaceholder("Your full name").fill("Demo Name");
-        page.getByPlaceholder("you@email.com").fill("DemoName123@gmail.com");
-        page.getByPlaceholder("+91 98765 43210").fill("9876543210");
-        page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Confirm Booking")).click();
-
-        assertThat(page.getByText("Your tickets are reserved.")).isVisible();
-        String bookingRefId = page.locator(".booking-ref").innerText();
-        page.getByText("View My Bookings").click();
-
-        //booking page validation
-        Locator bookedCard = page.getByTestId("booking-card");
-        Locator bookedRefId = bookedCard.filter(new Locator.FilterOptions().setHasText(bookingRefId));
-        assertThat(bookedRefId).isVisible();
+        bookingFormPage.fillAndConfirmBooking("Test Name",
+                "test.id@gmail.com",
+                "9876543210");
+        bookingFormPage.validateBooking();
     }
 }

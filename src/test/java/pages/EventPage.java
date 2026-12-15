@@ -37,6 +37,6 @@ public class EventPage {
     public BookingFormPage proceedToBookingEvent(String titleCard){
         Locator targetCard = findEventCard(titleCard);
         targetCard.getByTestId("book-now-btn").click();
-        return new BookingFormPage();
+        return new BookingFormPage(page);
     }
 }
