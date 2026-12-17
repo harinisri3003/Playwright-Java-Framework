@@ -16,4 +16,12 @@ public class DashboardPage {
     public void waitForEventsToLoad(){
         assertThat(page.getByRole(AriaRole.LINK, new Page.GetByRoleOptions().setName("Browse Events →"))).isVisible();
     }
+
+    public MyBookingsPage goToMyBookings(){
+        page.getByRole(AriaRole.LINK,
+                new Page.GetByRoleOptions().setName("My Bookings").setExact(true)).first().click();
+        MyBookingsPage myBookingsPage = new MyBookingsPage(page);
+        myBookingsPage.waitForBookingsPage();
+        return myBookingsPage;
+    }
 }

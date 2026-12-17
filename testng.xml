@@ -6,6 +6,7 @@
         <classes>
             <class name = "tests.FrameworkBuildDataDrivenTest" />
             <class name = "tests.FrameworkBuildTest" />
+            <class name = "tests.CancelBookingTest" />
         </classes>
 
     </test>
