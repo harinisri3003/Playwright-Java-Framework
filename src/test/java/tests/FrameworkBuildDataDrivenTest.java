@@ -16,6 +16,7 @@ public class FrameworkBuildDataDrivenTest extends TestBase {
     }
 
     @Test(
+            groups = {"framework"},
             description = "Create Event - Book that Event",
             dataProvider = "eventBookingData"
     )

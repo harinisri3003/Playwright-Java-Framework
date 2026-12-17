@@ -18,7 +18,7 @@ public class TestBase {
     Page page;
     String base_url;
 
-    @BeforeMethod
+    @BeforeMethod(alwaysRun = true)
     public void setUp() throws IOException {
 
         Properties prop = new Properties();
@@ -30,7 +30,8 @@ public class TestBase {
         prop.load(fis);
         fis.close();
 
-        String browserName = prop.getProperty("browser");
+        String browserName = System.getProperty("browser")!=null ? System.getProperty("browser"): prop.getProperty("browser");
+        String envName = System.getProperty("env")!=null ? System.getProperty("env"): prop.getProperty("env");
 
         // Step 1: Initialize Playwright FIRST
         playwright = Playwright.create();
@@ -52,7 +53,7 @@ public class TestBase {
         page = browser.newPage();
 
         // Step 4: Read URL
-        base_url = prop.getProperty("qa.base_url");
+        base_url = prop.getProperty(envName+".base_url");
     }
 
     @AfterMethod

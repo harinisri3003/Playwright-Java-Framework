@@ -9,7 +9,7 @@ import static com.microsoft.playwright.assertions.PlaywrightAssertions.assertTha
 
 public class FrameworkBuildTest extends TestBase {
 
-    @Test(description = "Create Event -Book that Event")
+    @Test(groups = {"framework"}, description = "Create Event -Book that Event")
     public void DemoTest() {
 
         String  eventTitle = "Playwright test event";
