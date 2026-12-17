@@ -1,0 +1,217 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000"
+     height="650"
+     viewBox="0 0 1000 650">
+
+    <defs>
+        <marker id="arrow" markerWidth="10" markerHeight="10"
+                refX="8" refY="3" orient="auto">
+            <path d="M0,0 L8,3 L0,6"
+                  fill="none"
+                  stroke="#64748b"
+                  stroke-width="1.5"/>
+        </marker>
+    </defs>
+
+    <!-- Background -->
+    <rect width="1000" height="650" rx="20" fill="#f8fafc"/>
+
+    <!-- Main Heading -->
+    <text x="500" y="48"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="26"
+          font-weight="bold"
+          fill="#172554">
+        Playwright Java Automation Framework
+    </text>
+
+    <text x="500" y="76"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="14"
+          fill="#64748b">
+        Framework Architecture
+    </text>
+
+    <!-- Test Classes -->
+    <rect x="340" y="110" width="320" height="75"
+          rx="12" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+
+    <text x="500" y="140"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="19"
+          font-weight="bold"
+          fill="#1e3a8a">
+        Test Classes
+    </text>
+
+    <text x="500" y="164"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="13"
+          fill="#1e40af">
+        FrameworkBuildTest
+    </text>
+
+    <!-- Arrow -->
+    <path d="M500 185 V225"
+          stroke="#64748b"
+          stroke-width="2"
+          marker-end="url(#arrow)"/>
+
+    <!-- Page Object Model -->
+    <rect x="340" y="235" width="320" height="85"
+          rx="12" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+
+    <text x="500" y="268"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="19"
+          font-weight="bold"
+          fill="#14532d">
+        Page Object Model
+    </text>
+
+    <text x="500" y="294"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="13"
+          fill="#166534">
+        Login | Dashboard | Admin Event
+    </text>
+
+    <!-- Arrow -->
+    <path d="M500 320 V360"
+          stroke="#64748b"
+          stroke-width="2"
+          marker-end="url(#arrow)"/>
+
+    <!-- Playwright -->
+    <rect x="340" y="370" width="320" height="85"
+          rx="12" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2"/>
+
+    <text x="500" y="403"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="19"
+          font-weight="bold"
+          fill="#4c1d95">
+        Playwright Java
+    </text>
+
+    <text x="500" y="429"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="13"
+          fill="#5b21b6">
+        Browser Automation
+    </text>
+
+    <!-- Arrow -->
+    <path d="M500 455 V495"
+          stroke="#64748b"
+          stroke-width="2"
+          marker-end="url(#arrow)"/>
+
+    <!-- Browser -->
+    <rect x="340" y="505" width="320" height="75"
+          rx="12" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
+
+    <text x="500" y="535"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="19"
+          font-weight="bold"
+          fill="#9a3412">
+        Browser
+    </text>
+
+    <text x="500" y="559"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="13"
+          fill="#9a3412">
+        Application Under Test
+    </text>
+
+    <!-- Test Base -->
+    <rect x="45" y="255" width="225" height="115"
+          rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+
+    <text x="157" y="290"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="18"
+          font-weight="bold"
+          fill="#075985">
+        Test Base
+    </text>
+
+    <text x="157" y="320"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="13"
+          fill="#075985">
+        Browser Setup
+    </text>
+
+    <text x="157" y="343"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="13"
+          fill="#075985">
+        Configuration
+    </text>
+
+    <path d="M270 312 H330"
+          stroke="#64748b"
+          stroke-width="2"
+          marker-end="url(#arrow)"/>
+
+    <!-- Test Data -->
+    <rect x="730" y="255" width="225" height="115"
+          rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+
+    <text x="842" y="290"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="18"
+          font-weight="bold"
+          fill="#92400e">
+        Test Data
+    </text>
+
+    <text x="842" y="320"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="13"
+          fill="#92400e">
+        JSON Data
+    </text>
+
+    <text x="842" y="343"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="13"
+          fill="#92400e">
+        TestNG DataProvider
+    </text>
+
+    <path d="M730 312 H670"
+          stroke="#64748b"
+          stroke-width="2"
+          marker-end="url(#arrow)"/>
+
+    <!-- Footer -->
+    <text x="500" y="620"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="13"
+          fill="#64748b">
+        Java | Playwright | TestNG | Maven | JSON
+    </text>
+
+</svg>
