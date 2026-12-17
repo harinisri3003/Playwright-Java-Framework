@@ -44,9 +44,8 @@ public class TestBase {
             browser = playwright.webkit().launch();
         }
         else {
-            browser = playwright.chromium().launch(
-                    new BrowserType.LaunchOptions().setHeadless(false)
-            );
+            //browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
+            browser = playwright.chromium().launch();
         }
 
         // Step 3: Create page
