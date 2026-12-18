@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
 
 # Playwright Java Framework
 
@@ -9,6 +8,7 @@
 ![Playwright](https://img.shields.io/badge/Playwright-1.65.1-2EAD33?logo=playwright&logoColor=white)
 ![TestNG](https://img.shields.io/badge/TestNG-7.12.0-red)
 ![Maven](https://img.shields.io/badge/Maven-Build%20Tool-C71A36?logo=apachemaven&logoColor=white)
+![Allure](https://img.shields.io/badge/Allure-Reporting-FF6A00?logo=allure&logoColor=white)
 
 <img src="https://skillicons.dev/icons?i=java,maven,idea,git,github" />
 
@@ -48,7 +48,30 @@
 | **Browser Automation** | **Configuration Management** |
 | Playwright Java | Environment & browser settings |
 
+| **Allure Reporting** | **Parallel Execution** |
+|:---:|:---:|
+| Test execution reports | Concurrent test execution |
+
+| **GitHub Actions** | **MCP Server** |
+|:---:|:---:|
+| CI workflow automation | Planned integration |
+
 </div>
+
+## Reporting & Execution
+
+<div align="center">
+
+![Allure](https://img.shields.io/badge/Allure-Test%20Reports-FF6A00?logo=allure&logoColor=white)
+![Parallel](https://img.shields.io/badge/TestNG-Parallel%20Execution-red)
+![CI](https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-2088FF?logo=githubactions&logoColor=white)
+
+</div>
+
+- **Allure Reports** – Detailed test execution results and reporting.
+- **Parallel Execution** – Execute multiple test cases concurrently using TestNG.
+- **GitHub Actions** – Automate framework execution through CI workflows.
+- **MCP Server** – Planned integration for connecting automation capabilities with AI tools.
 
 ## Project Structure
 
